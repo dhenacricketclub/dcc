@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DCC | Guests</title>
+    <link rel="stylesheet" href="../styles/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body style="margin: 0; padding: 0; min-height: 100vh; background: linear-gradient(rgba(2, 6, 23, 0.4), rgba(2, 6, 23, 0.7)), url('../assets/images/BGimage.jpg') no-repeat center top fixed; background-size: cover; color: #f8fafc; font-family: 'Inter', sans-serif; background-color: #020617;">
+
+    <div style="padding: 20px 5%; position: absolute; top: 0; left: 0; z-index: 100;">
+        <a href="../index.html" style="text-decoration: none; display: inline-flex; align-items: center; gap: 8px; color: #f97316; font-weight: 700; font-size: 1.1rem; background: rgba(255,255,255,0.05); padding: 8px 20px; border-radius: 50px; border: 1px solid rgba(255,255,255,0.1); backdrop-filter: blur(10px); transition: 0.3s; line-height: 1;">
+            <span style="font-size: 1.4rem; display: flex; align-items: center;">←</span> 
+            <span style="display: flex; align-items: center;">Back</span>
+        </a>
+    </div>
+
+    <section class="container" style="padding-top: 120px; padding-bottom: 80px;">
+        
+        <div style="text-align: center; margin-bottom: 60px;">
+            <h2 style="font-size: clamp(2.5rem, 8vw, 4rem); font-weight: 900; margin: 0; text-transform: uppercase; letter-spacing: -1px; background: linear-gradient(180deg, #fff 0%, #94a3b8 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Honorary Guests</h2>
+            <div style="width: 60px; height: 4px; background: #f97316; margin: 15px auto; border-radius: 2px;"></div>
+            <p style="color: #94a3b8; font-size: 1.1rem; font-weight: 500;">Distinguished supporters of the DCC Family</p>
+        </div>
+
+        <div class="grid">
+            <div class="card guest-card">
+                <div class="img-container">
+                    <img src="../assets/images/Ujjwal.jpeg" alt="Ujjwal Kumar Gupta">
+                </div>
+                <h3>Ujjwal Kumar Gupta</h3>
+                <span class="role-tag">Guest</span>
+            </div>
+
+            <div class="card guest-card">
+                <div class="img-container">
+                    <img src="../assets/images/Aaryan.jpeg" alt="Aaryan Sharma">
+                </div>
+                <h3>Aaryan Sharma</h3>
+                <span class="role-tag">Guest</span>
+            </div>
+
+            <div class="card guest-card">
+                <div class="img-container">
+                    <img src="../assets/images/Deepak.jpeg" alt="Deepak Shah">
+                </div>
+                <h3>Deepak Shah</h3>
+                <span class="role-tag">Guest</span>
+            </div>
+
+            <div class="card guest-card">
+                <div class="img-container">
+                    <img src="../assets/images/Dhirendar.jpeg" alt="Dhirendra Kumar">
+                </div>
+                <h3>Dhirendra Kumar</h3>
+                <span class="role-tag">Guest</span>
+            </div>
+
+            <div class="card guest-card">
+                <div class="img-container">
+                    <img src="../assets/images/SunilG.jpeg" alt="Sunil Kumar">
+                </div>
+                <h3>Sunil Kumar</h3>
+                <span class="role-tag">Guest</span>
+            </div>
+
+            <div class="card guest-card">
+                <div class="img-container">
+                    <img src="../assets/images/Lalu.jpeg" alt="Lalu Kumar">
+                </div>
+                <h3>Lalu Kumar</h3>
+                <span class="role-tag">Guest</span>
+            </div>
+
+            <div class="card guest-card">
+                <div class="img-container">
+                    <img src="../assets/images/Nitish.jpeg" alt="Nitish Kumar">
+                </div>
+                <h3>Nitish Kumar</h3>
+                <span class="role-tag">Guest</span>
+            </div>
+
+            <div class="card guest-card">
+                <div class="img-container">
+                    <img src="../assets/images/Rupesh.jpeg" alt="Rupesh Kumar">
+                </div>
+                <h3>Rupesh Kumar</h3>
+                <span class="role-tag">Guest</span>
+            </div>
+
+            <div class="card guest-card">
+                <div class="img-container">
+                    <img src="../assets/images/Sanjeev.jpeg" alt="Sanjeev Kumar">
+                </div>
+                <h3>Sanjeev Kumar</h3>
+                <span class="role-tag">Guest</span>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 DCC Cricket Club. All Rights Reserved.</p>
+        <p class="dev-credit">Built with <span style="color:#f97316;">❤</span> by <a href="developer.html" style="color:#f97316; text-decoration:none; font-weight:bold;">Darshan Bhandari</a></p>
+    </footer>
+
+    <style>
+        .guest-card {
+            background: linear-gradient(135deg, rgba(255,255,255,0.08) 0%, rgba(255,255,255,0.03) 100%) !important;
+            border: 1px solid rgba(255,255,255,0.1) !important;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275) !important;
+            text-align: center;
+            padding: 30px 20px !important;
+        }
+
+        .guest-card:hover {
+            background: rgba(255,255,255,0.12) !important;
+            border-color: #f97316 !important;
+            box-shadow: 0 15px 40px rgba(249, 115, 22, 0.15) !important;
+        }
+
+        .img-container {
+            width: 140px;
+            height: 140px;
+            margin: 0 auto 15px;
+            position: relative;
+            border-radius: 50%;
+            padding: 5px;
+            background: linear-gradient(45deg, #f97316, transparent);
+        }
+
+        .img-container img {
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid #020617;
+        }
+
+        .guest-card h3 {
+            margin: 10px 0 5px;
+            font-size: 1.4rem;
+            color: #ffffff;
+            font-weight: 700;
+        }
+
+        .role-tag {
+            display: inline-block;
+            background: rgba(249, 115, 22, 0.1) !important;
+            color: #f97316 !important;
+            border: 1px solid rgba(249, 115, 22, 0.3);
+            padding: 4px 12px;
+            border-radius: 8px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        @media (max-width: 768px) {
+            .container { padding-top: 100px; }
+        }
+    </style>
+</body>
+</html>

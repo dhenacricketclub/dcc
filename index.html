@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DCC | Home</title>
+    <link rel="stylesheet" href="styles/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+
+    <style>
+        @keyframes shimmer {
+            0% { left: -100%; }
+            100% { left: 100%; }
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); opacity: 1; }
+            50% { transform: scale(1.5); opacity: 0.5; }
+            100% { transform: scale(1); opacity: 1; }
+        }
+        
+        /* New helper class for long text on mobile */
+        .responsive-contact-link {
+            color: #fff; 
+            text-decoration: none; 
+            font-weight: 700; 
+            transition: 0.3s;
+            /* Adjust size based on screen width */
+            font-size: clamp(0.9rem, 4vw, 1.1rem);
+            /* Ensure it wraps if the screen is tiny */
+            word-break: break-all;
+        }
+
+        .contact-container {
+            display: flex; 
+            flex-wrap: wrap; 
+            justify-content: center; 
+            gap: 30px;
+        }
+
+        @media (max-width: 480px) {
+            .contact-container {
+                gap: 20px;
+                justify-content: flex-start;
+            }
+        }
+    </style>
+</head>
+
+<body style="margin: 0; padding: 0; min-height: 100vh; background: linear-gradient(rgba(2, 6, 23, 0.4), rgba(2, 6, 23, 0.4)), url('assets/images/BGimage.jpg') no-repeat center top fixed; background-size: cover; color: #f8fafc; font-family: 'Inter', sans-serif;">
+
+    <main style="padding: 80px 5% 60px; min-height: 100vh;">
+        
+        <section style="text-align: center; margin-bottom: 80px; position: relative;">
+            <h1 style="font-size: clamp(5rem, 20vw, 10rem); font-weight: 900; margin: 0; line-height: 0.8; opacity: 0.05; position: absolute; width: 100%; top: -20px; z-index: -1; pointer-events: none;">DCC</h1>
+            <h1 style="font-size: clamp(4rem, 15vw, 7rem); font-weight: 900; margin: 0; line-height: 1; background: linear-gradient(180deg, #fff 0%, #94a3b8 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">DCC</h1>
+            <p style="font-size: 1.1rem; letter-spacing: 10px; color: #f97316; font-weight: 800; margin-bottom: 60px; text-shadow: 0 0 20px rgba(249, 115, 22, 0.3);">DHENA CRICKET CLUB</p>
+            
+            <div style="background: linear-gradient(135deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.03)); border: 1px solid rgba(255, 255, 255, 0.15); backdrop-filter: blur(15px); border-radius: 24px; padding: 35px 25px; max-width: 500px; margin: 0 auto; position: relative; overflow: hidden; box-shadow: 0 20px 40px rgba(0,0,0,0.4), inset 0 0 20px rgba(255,255,255,0.05); border-bottom: 4px solid #f97316;">
+                <div style="position: absolute; top: 0; left: -100%; width: 100%; height: 100%; background: linear-gradient(90deg, transparent, rgba(255,255,255,0.05), transparent); animation: shimmer 3s infinite;"></div>
+                <div id="live-indicator" style="display: none; justify-content: center; align-items: center; gap: 8px; margin-bottom: 15px;">
+                    <span style="width: 10px; height: 10px; background: #ef4444; border-radius: 50%; display: inline-block; animation: pulse 1.5s infinite;"></span>
+                    <span style="color: #ffffff; font-weight: 900; font-size: 1rem; letter-spacing: 2px; text-transform: uppercase;">Match In Progress</span>
+                </div>
+                <br>
+                <h2 style="color: #f97316; margin-top: 0; text-transform: uppercase; font-size: 0.85rem; letter-spacing: 3px; font-weight: 800; opacity: 0.9;">Next Match</h2>
+                <p id="match-time" style="margin: 15px 0 5px; color: #ffffff; font-weight: 700; font-size: 1.6rem; letter-spacing: -0.5px;">Loading...</p>
+                <div style="display: inline-block; background: rgba(249, 115, 22, 0.1); padding: 6px 15px; border-radius: 12px; border: 1px solid rgba(249, 115, 22, 0.2); margin-top: 10px;">
+                    <p style="margin: 0; font-size: 0.9rem; color: #f97316; font-weight: 700; letter-spacing: 1px;">6:30 AM — 8:30 AM <span style="font-weight: 400; opacity: 0.7;">IST</span></p>
+                </div>
+            </div>
+        </section>
+
+        <section style="max-width: 900px; margin: 0 auto; display: flex; flex-direction: column; gap: 20px;">
+            <a href="pages/playing-xi.html" style="text-decoration: none; color: inherit;">
+    <div class="nav-card playing-xi-card">
+        <div class="player-mini-grid">
+            <img src="assets/images/Guddu.jpeg" class="mini-photo" alt="Player">
+            <img src="assets/images/Punit.jpeg" class="mini-photo" alt="Player">
+            <img src="assets/images/Jitesh.jpeg" class="mini-photo" alt="Player">
+            <img src="assets/images/Jagat.jpeg" class="mini-photo" alt="Player">
+            
+            <img src="assets/images/Bhagat.jpeg" class="mini-photo" alt="Player">
+            <img src="assets/images/Rohit.jpeg" class="mini-photo" alt="Player">
+            <img src="assets/images/Aman.jpeg" class="mini-photo" alt="Player">
+            <img src="assets/images/Saksham.jpeg" class="mini-photo" alt="Player">
+            
+            <img src="assets/images/Ajay.jpeg" class="mini-photo" alt="Player">
+            <img src="assets/images/Sunil.jpeg" class="mini-photo" alt="Player">
+            <img src="assets/images/Deepanshu.jpeg" class="mini-photo" alt="Player">
+            <img src="assets/images/Roshan.jpeg" class="mini-photo" alt="Player">
+        </div>
+
+        <div class="nav-card-content">
+            <h2 style="margin-top: 10px;">View our Playing XI</h2>
+            <p>Meet the warriors of Dhena Cricket Club.</p>
+        </div>
+        <div class="arrow" style="position: absolute; right: 25px; bottom: 45px;">→</div>
+    </div>
+</a>
+            <a href="pages/featured.html" style="text-decoration: none; color: inherit;">
+                <div class="nav-card">
+                    <div class="nav-card-content">
+                        <h2>Our Featured Contents</h2>
+                        <p>Relive the highlights, videos, and club gallery.</p>
+                    </div>
+                    <div class="arrow">→</div>
+                </div>
+            </a>
+            <a href="pages/coaches.html" style="text-decoration: none; color: inherit;">
+                <div class="nav-card">
+                    <div class="nav-card-content">
+                        <h2>Coaches & Mentors</h2>
+                        <p>The tactical minds behind our success.</p>
+                    </div>
+                    <div class="arrow">→</div>
+                </div>
+            </a>
+            <a href="pages/guests.html" style="text-decoration: none; color: inherit;">
+                <div class="nav-card">
+                    <div class="nav-card-content">
+                        <h2>View our Guests</h2>
+                        <p>Honorable mentions and visitors of DCC.</p>
+                    </div>
+                    <div class="arrow">→</div>
+                </div>
+            </a>
+            <a href="pages/developer.html" style="text-decoration: none; color: inherit;">
+                <div class="nav-card">
+                    <div class="nav-card-content">
+                        <h2>About the Developer</h2>
+                        <p>The engineer behind the digital home of DCC.</p>
+                    </div>
+                    <div class="arrow">→</div>
+                </div>
+            </a>
+        </section>
+
+        <section style="display: flex; flex-wrap: wrap; gap: 30px; justify-content: center; max-width: 1100px; margin: 100px auto;">
+            <div style="flex: 1; min-width: 320px; background: rgba(15, 23, 42, 0.7); padding: 40px; border-radius: 24px; border: 1px solid rgba(255,255,255,0.05); backdrop-filter: blur(10px); border-bottom: 4px solid #f97316">
+                <h3 style="color: #f97316; font-size: 1.8rem; margin-top: 0; margin-bottom: 20px;">About Us</h3>
+                <p style="line-height: 1.8; color: #cbd5e1; font-size: 1rem;">
+                    Founded on the principles of discipline and sportsmanship, <strong>Dhena Cricket Club (DCC)</strong> is more than just a sports team—it is a community. We are a premier local club committed to nurturing raw talent.
+                </p>
+            </div>
+            <div style="flex: 1; min-width: 320px; background: rgba(15, 23, 42, 0.7); padding: 40px; border-radius: 24px; border: 1px solid rgba(255,255,255,0.05); backdrop-filter: blur(10px); border-bottom: 4px solid #f97316">
+                <h3 style="color: #f97316; font-size: 1.8rem; margin-top: 0; margin-bottom: 20px;">Our Legacy</h3>
+                <p style="line-height: 1.8; color: #cbd5e1; font-size: 1rem;">
+                    DCC has been a breeding ground for champions for years. Our history is etched into every boundary hit and every wicket taken in the name of Dhena.
+                </p>
+            </div>
+        </section>
+
+        <section style="max-width: 1100px; margin: 40px auto 0; display: flex; justify-content: center;">
+            <div style="width: 100%; background: rgba(15, 23, 42, 0.8); padding: 40px 20px; border-radius: 24px; border: 1px solid rgba(255,255,255,0.1); backdrop-filter: blur(15px); border-bottom: 4px solid #f97316; text-align: center;">
+                <h3 style="color: #f97316; font-size: 1.8rem; margin: 0 0 30px; text-transform: uppercase; letter-spacing: 2px;">Contact Us</h3>
+                
+                <div class="contact-container">
+                    <div style="display: flex; align-items: center; gap: 15px;">
+                        <div style="flex-shrink: 0; background: rgba(249, 115, 22, 0.2); width: 45px; height: 45px; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #f97316;">
+                            📞
+                        </div>
+                        <div style="text-align: left;">
+                            <p style="margin: 0; font-size: 0.75rem; color: #94a3b8; text-transform: uppercase; letter-spacing: 1px;">Call Us</p>
+                            <a href="tel:+919576382641" class="responsive-contact-link">+91 95763 82641</a>
+                        </div>
+                    </div>
+
+                    <div style="display: flex; align-items: center; gap: 15px;">
+                        <div style="flex-shrink: 0; background: rgba(249, 115, 22, 0.2); width: 45px; height: 45px; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #f97316;">
+                            ✉️
+                        </div>
+                        <div style="text-align: left;">
+                            <p style="margin: 0; font-size: 0.75rem; color: #94a3b8; text-transform: uppercase; letter-spacing: 1px;">Email Us</p>
+                            <a href="mailto:dhenacricketclub@gmail.com" class="responsive-contact-link">dhenacricketclub@gmail.com</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 DCC Cricket Club. All Rights Reserved.</p>
+        <p class="dev-credit">Built with <span style="color:#f97316;">❤</span> by <a href="pages/developer.html">Darshan Bhandari</a></p>
+    </footer>
+
+    <script>
+        function updateMatchSection() {
+    const now = new Date();
+    
+    // Get India Time
+    const indiaTime = new Intl.DateTimeFormat('en-IN', {
+        timeZone: 'Asia/Kolkata',
+        hour: 'numeric',
+        minute: 'numeric',
+        hour12: false
+    }).formatToParts(now);
+
+    const hours = parseInt(indiaTime.find(p => p.type === 'hour').value);
+    const minutes = parseInt(indiaTime.find(p => p.type === 'minute').value);
+    const currentTimeInMinutes = (hours * 60) + minutes;
+
+    // Match Window: 6:30 AM (390) to 8:30 AM (510)
+    const matchStart = 390;
+    const matchEnd = 510;
+
+    const liveIndicator = document.getElementById('live-indicator');
+    const matchTimeElement = document.getElementById('match-time');
+
+    // 1. HANDLE LIVE STATUS
+    if (currentTimeInMinutes >= matchStart && currentTimeInMinutes <= matchEnd) {
+        liveIndicator.style.display = 'flex'; // Show "Match In Progress"
+    } else {
+        liveIndicator.style.display = 'none'; // Hide "Match In Progress"
+    }
+
+    // 2. HANDLE NEXT MATCH DATE
+    let nextMatchDate = new Date(now);
+    
+    // If it is currently past 6:30 AM, the "Next Match" is tomorrow
+    if (currentTimeInMinutes >= matchStart) {
+        nextMatchDate.setDate(now.getDate() + 1);
+    } 
+    // If it is before 6:30 AM, the "Next Match" is today
+    else {
+        nextMatchDate.setDate(now.getDate());
+    }
+
+    const options = { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' };
+    matchTimeElement.innerText = nextMatchDate.toLocaleDateString('en-IN', options);
+}
+
+// Run immediately and then every minute
+updateMatchSection();
+setInterval(updateMatchSection, 60000);
+    </script>
+</body>
+</html>

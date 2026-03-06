@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DCC | About Developer</title>
+    <link rel="stylesheet" href="../styles/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body style="margin: 0; padding: 0; min-height: 100vh; background: linear-gradient(rgba(2, 6, 23, 0.4), rgba(2, 6, 23, 0.7)), url('../assets/images/BGimage.jpg') no-repeat center top fixed; background-size: cover; color: #f8fafc; font-family: 'Inter', sans-serif; background-color: #020617;">
+
+    <div style="padding: 20px 5%; position: absolute; top: 0; left: 0; z-index: 100;">
+        <a href="../index.html" style="text-decoration: none; display: inline-flex; align-items: center; gap: 8px; color: #f97316; font-weight: 700; font-size: 1.1rem; background: rgba(255,255,255,0.05); padding: 8px 20px; border-radius: 50px; border: 1px solid rgba(255,255,255,0.1); backdrop-filter: blur(10px); transition: 0.3s; line-height: 1;">
+            <span style="font-size: 1.4rem; display: flex; align-items: center;">←</span> 
+            <span style="display: flex; align-items: center;">Back</span>
+        </a>
+    </div>
+
+    <section class="container" style="padding-top: 120px; padding-bottom: 80px;">
+        
+        <div style="text-align: center; margin-bottom: 60px;">
+            <h2 style="font-size: clamp(2.5rem, 8vw, 4rem); font-weight: 900; margin: 0; text-transform: uppercase; letter-spacing: -1px; background: linear-gradient(180deg, #fff 0%, #94a3b8 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Developer</h2>
+            <div style="width: 60px; height: 4px; background: #f97316; margin: 15px auto; border-radius: 2px;"></div>
+            <p style="color: #94a3b8; font-size: 1.1rem; font-weight: 500;">The Architect of DCC Digital Presence</p>
+        </div>
+
+        <div style="display: flex; justify-content: center; align-items: center;">
+            <div class="card dev-card">
+                <div class="img-container">
+                    <img src="../assets/images/Darshan.jpg" alt="Darshan Bhandari">
+                </div>
+                <h3>Darshan Bhandari</h3>
+                <span class="role-tag">Software Engineer</span>
+                <p class="description">
+                    Software Engineer at Cognizant, specialized in building scalable, 
+                    high-performance applications that simplify lives.
+                </p>
+                
+                <div style="margin-top: 20px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,0.1);">
+                    <p style="font-style: italic; color: #f97316; font-size: 0.9rem; margin: 0; letter-spacing: 0.5px;">
+                        "Engineering with Passion • Designing with Purpose"
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 DCC Cricket Club. All Rights Reserved.</p>
+        <p class="dev-credit">Built with <span style="color:#f97316;">❤</span> by <a href="developer.html" style="color:#f97316; text-decoration:none; font-weight:bold;">Darshan Bhandari</a></p>
+    </footer>
+
+    <style>
+        .dev-card {
+            background: linear-gradient(135deg, rgba(255,255,255,0.08) 0%, rgba(255,255,255,0.03) 100%) !important;
+            border: 1px solid rgba(255,255,255,0.1) !important;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275) !important;
+            text-align: center;
+            padding: 40px 30px !important;
+            max-width: 450px; /* Specific width for profile */
+            width: 90%;
+        }
+
+        .dev-card:hover {
+            background: rgba(255,255,255,0.12) !important;
+            border-color: #f97316 !important;
+            box-shadow: 0 15px 40px rgba(249, 115, 22, 0.15) !important;
+            transform: translateY(-5px);
+        }
+
+        .img-container {
+            width: 160px; /* Slightly larger for the dev profile */
+            height: 160px;
+            margin: 0 auto 15px;
+            position: relative;
+            border-radius: 50%;
+            padding: 5px;
+            background: linear-gradient(45deg, #f97316, transparent);
+        }
+
+        .img-container img {
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid #020617;
+        }
+
+        .dev-card h3 {
+            margin: 10px 0 5px;
+            font-size: 1.8rem;
+            color: #ffffff;
+            font-weight: 700;
+        }
+
+        .role-tag {
+            display: inline-block;
+            background: rgba(249, 115, 22, 0.1) !important;
+            color: #f97316 !important;
+            border: 1px solid rgba(249, 115, 22, 0.3);
+            padding: 4px 14px;
+            border-radius: 8px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 20px;
+        }
+
+        .description {
+            font-size: 1rem;
+            opacity: 0.9;
+            line-height: 1.6;
+            color: #cbd5e1;
+            margin: 0;
+        }
+
+        @media (max-width: 768px) {
+            .container { padding-top: 100px; }
+            .dev-card { padding: 30px 20px !important; }
+        }
+    </style>
+</body>
+</html>

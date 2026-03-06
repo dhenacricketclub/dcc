@@ -1,0 +1,219 @@
+:root {
+    --bg-dark: #020617;
+    --dcc-blue: #1e3a8a;
+    --dcc-orange: #f97316;
+    --text-light: #f8fafc;
+    --glass: rgba(255, 255, 255, 0.05);
+    --gradient: linear-gradient(135deg, #020617 0%, #1e40af 50%, #f97316 100%);
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; }
+
+body { background-color: var(--bg-dark); color: var(--text-light); line-height: 1.6; }
+
+/* Navigation & Logo */
+header {
+    background: rgba(2, 6, 23, 0.95);
+    padding: 1rem 5%;
+    display: flex;
+    align-items: center;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 2000;
+    border-bottom: 2px solid var(--dcc-orange);
+    backdrop-filter: blur(10px);
+}
+
+.hamburger { cursor: pointer; font-size: 1.8rem; color: var(--dcc-orange); margin-right: 20px; }
+
+.logo a {
+    color: white;
+    text-decoration: none;
+    font-size: 1.8rem;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+.logo span { color: var(--dcc-orange); }
+
+/* Sidebar Menu */
+.nav-drawer {
+    position: fixed;
+    top: 0;
+    left: -320px;
+    width: 300px;
+    height: 100vh;
+    background: #0f172a;
+    padding-top: 80px;
+    transition: 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    z-index: 1500;
+    box-shadow: 10px 0 30px rgba(0,0,0,0.5);
+}
+.nav-drawer.active { left: 0; }
+.nav-drawer a {
+    display: block;
+    padding: 15px 30px;
+    color: white;
+    text-decoration: none;
+    font-size: 1.1rem;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+.nav-drawer a:hover { background: var(--dcc-orange); color: white; }
+
+/* Main Container */
+.container { padding: 120px 8% 60px; min-height: 100vh; }
+.section-title { text-align: center; font-size: 3rem; margin-bottom: 50px; text-transform: uppercase; color: white; }
+
+/* Cards & Grid */
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; }
+
+.card {
+    background: var(--glass);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 20px;
+    padding: 25px;
+    text-align: center;
+    transition: 0.3s;
+    backdrop-filter: blur(5px);
+}
+.card:hover { transform: translateY(-10px); border-color: var(--dcc-orange); box-shadow: 0 10px 30px rgba(249, 115, 22, 0.2); }
+
+.card img {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+    border: 4px solid var(--dcc-orange);
+}
+
+.role-tag {
+    display: inline-block;
+    background: var(--dcc-orange);
+    color: white;
+    padding: 4px 15px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+/* Featured Section - Videos */
+.video-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 40px; }
+.video-card { background: var(--glass); border-radius: 15px; overflow: hidden; }
+.video-card p { padding: 15px; text-align: center; font-size: 0.9rem; }
+
+video { width: 100%; display: block; background: #000; }
+.portrait-video { width: 280px; margin: 0 auto; border-radius: 10px; }
+
+/* Footer */
+footer {
+    background: #020617;
+    padding: 40px 5%;
+    text-align: center;
+    border-top: 1px solid rgba(255,255,255,0.1);
+}
+footer a { color: var(--dcc-orange); text-decoration: none; font-weight: bold; }
+
+/* Navigation Portal Cards */
+.nav-card {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    padding: 25px 35px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    border-bottom: 4px solid #ffe5d3;
+}
+
+.nav-card:hover {
+    background: rgba(255, 255, 255, 0.08);
+    transform: translateX(10px);
+    border-color: #f97316;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.nav-card h2 {
+    margin: 0;
+    font-size: 1.5rem;
+    color: #fff;
+    font-weight: 700;
+}
+
+.nav-card p {
+    margin: 5px 0 0 0;
+    font-size: 0.95rem;
+    color: #94a3b8;
+}
+
+.nav-card .arrow {
+    font-size: 2rem;
+    color: #f97316;
+    transition: transform 0.3s ease;
+}
+
+.nav-card:hover .arrow {
+    transform: translateX(5px);
+}
+
+/* Specific styling for the Developer nav card on index */
+.nav-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(249, 115, 22, 0.05), transparent);
+    transition: 0.5s;
+}
+
+.nav-card:hover::before {
+    left: 100%;
+}
+
+@media (max-width: 768px) {
+    body {
+        /* This ensures the ball stays in view on vertical mobile screens */
+        background-position: center top !important;
+        background-attachment: fixed !important;
+    }
+}
+
+/* Mini Grid for Playing XI Card */
+.player-mini-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 4 photos per row */
+    gap: 10px;
+    margin-bottom: 20px;
+    padding: 10px;
+    background: rgba(0, 0, 0, 0.2);
+    border-radius: 15px;
+}
+
+.mini-photo {
+    width: 100%;
+    aspect-ratio: 1/1; /* Keeps them perfectly round */
+    border-radius: 50%;
+    border: 2px solid rgba(249, 115, 22, 0.5);
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.nav-card:hover .mini-photo {
+    transform: scale(1.1);
+    border-color: #f97316;
+}
+
+/* Specific styling for the Playing XI card to handle the extra height */
+.playing-xi-card {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    padding: 25px !important;
+}

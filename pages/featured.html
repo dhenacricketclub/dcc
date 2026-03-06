@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DCC | Featured</title>
+    <link rel="stylesheet" href="../styles/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body style="margin: 0; padding: 0; min-height: 100vh; background: linear-gradient(rgba(2, 6, 23, 0.4), rgba(2, 6, 23, 0.7)), url('../assets/images/BGimage.jpg') no-repeat center top fixed; background-size: cover; color: #f8fafc; font-family: 'Inter', sans-serif; background-color: #020617;">
+
+    <div style="padding: 20px 5%; position: absolute; top: 0; left: 0; z-index: 100;">
+        <a href="../index.html" style="text-decoration: none; display: inline-flex; align-items: center; gap: 8px; color: #f97316; font-weight: 700; font-size: 1.1rem; background: rgba(255,255,255,0.05); padding: 8px 20px; border-radius: 50px; border: 1px solid rgba(255,255,255,0.1); backdrop-filter: blur(10px); transition: 0.3s; line-height: 1;">
+            <span style="font-size: 1.4rem; display: flex; align-items: center;">←</span> 
+            <span style="display: flex; align-items: center;">Back</span>
+        </a>
+    </div>
+
+    <section class="container" style="padding-top: 120px; padding-bottom: 80px;">
+        
+        <div style="text-align: center; margin-bottom: 60px;">
+            <h2 style="font-size: clamp(2.5rem, 8vw, 4rem); font-weight: 900; margin: 0; text-transform: uppercase; letter-spacing: -1px; background: linear-gradient(180deg, #fff 0%, #94a3b8 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Club Highlights</h2>
+            <div style="width: 60px; height: 4px; background: #f97316; margin: 15px auto; border-radius: 2px;"></div>
+            <p style="color: #94a3b8; font-size: 1.1rem; font-weight: 500;">Moments that define our spirit</p>
+        </div>
+
+        <h3 class="sub-heading">Videos</h3>
+        <div class="video-grid" style="margin-bottom: 60px;">
+            <div class="card feat-card">
+                <video controls style="width: 100%; border-radius: 10px;">
+                    <source src="../assets/videos/Diwali-1.mp4">
+                </video>
+                <p class="description">Team DCC celebrating Diwali together - Landscape Highlights.</p>
+            </div>
+        </div>
+
+        <h3 class="sub-heading">Gallery</h3>
+        <div class="grid">
+            <div class="card feat-card">
+                <img src="../assets/images/Holi-1.jpeg" alt="Holi">
+                <p class="description">Holi 2025: Team colors and joy.</p>
+            </div>
+            <div class="card feat-card">
+                <img src="../assets/images/Trip-1.jpeg" alt="Trip">
+                <p class="description">Annual Team Trip: Memories outside the pitch.</p>
+            </div>
+            <div class="card feat-card">
+                <img src="../assets/images/Holi-2.jpeg" alt="Holi">
+                <p class="description">Holi 2025: Celebrating with the squad.</p>
+            </div>
+            <div class="card feat-card">
+                <img src="../assets/images/Trip-2.jpeg" alt="Trip">
+                <p class="description">Squad goals during the annual outing.</p>
+            </div>
+            <div class="card feat-card">
+                <img src="../assets/images/Trip-3.jpeg" alt="Trip">
+                <p class="description">Exploring new landscapes together.</p>
+            </div>
+            <div class="card feat-card">
+                <img src="../assets/images/Trip-4.jpeg" alt="Trip">
+                <p class="description">Bonding beyond the boundary ropes.</p>
+            </div>
+            <div class="card feat-card">
+                <img src="../assets/images/Holi-3.jpeg" alt="Holi">
+                <p class="description">Holi 2026: Team colors and joy.</p>
+            </div>
+            <div class="card feat-card">
+                <img src="../assets/images/Holi-4.jpeg" alt="Holi">
+                <p class="description">Holi 2026: Celebrating with the squad.</p>
+            </div>
+            <div class="card feat-card">
+                <img src="../assets/images/Holi-5.jpeg" alt="Holi">
+                <p class="description">Holi 2026: Enjoying folk songs within the team.</p>
+            </div>             
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 DCC Cricket Club. All Rights Reserved.</p>
+        <p class="dev-credit">Built with <span style="color:#f97316;">❤</span> by <a href="developer.html" style="color:#f97316; text-decoration:none; font-weight:bold;">Darshan Bhandari</a></p>
+    </footer>
+
+    <style>
+        .sub-heading {
+            font-size: 1.8rem;
+            color: #ffffff;
+            margin-bottom: 25px;
+            border-left: 4px solid #f97316;
+            padding-left: 15px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .feat-card {
+            background: linear-gradient(135deg, rgba(255,255,255,0.08) 0%, rgba(255,255,255,0.03) 100%) !important;
+            border: 1px solid rgba(255,255,255,0.1) !important;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275) !important;
+            padding: 15px !important; /* Tight padding for a modern frame look */
+            text-align: left;
+        }
+
+        .feat-card:hover {
+            background: rgba(255,255,255,0.12) !important;
+            border-color: #f97316 !important;
+            box-shadow: 0 15px 40px rgba(249, 115, 22, 0.15) !important;
+            transform: translateY(-5px);
+        }
+
+        .feat-card img {
+            width: 100%;
+            height: 200px; /* Fixed height for consistency in grid */
+            object-fit: cover;
+            border-radius: 10px;
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .description {
+            font-size: 0.95rem;
+            opacity: 0.8;
+            line-height: 1.5;
+            color: #cbd5e1;
+            margin-top: 15px;
+            font-weight: 500;
+        }
+
+        .video-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        @media (max-width: 768px) {
+            .container { padding-top: 100px; }
+            .feat-card img { height: auto; }
+        }
+    </style>
+
+    <script>
+        const allVideos = document.querySelectorAll('video');
+        allVideos.forEach(video => {
+            video.addEventListener('play', function() {
+                allVideos.forEach(otherVideo => {
+                    if (otherVideo !== video) {
+                        otherVideo.pause();
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
